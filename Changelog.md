@@ -1,3 +1,7 @@
+# Version 2.1:
+* Added checkboxes for format
+![](https://i.ibb.co/LXQPxJYR/image.png)
+
 # Version 2.0:
 A lot changed.
 * Switched to a web implementation hosted at https://joeytheduck1.github.io/AniManga-Ranker/
