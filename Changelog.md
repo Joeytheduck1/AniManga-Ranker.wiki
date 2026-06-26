@@ -1,3 +1,6 @@
+# Version 2.1.1:
+* Editing sorted list now properly updates debug info and GUI
+
 # Version 2.1:
 * Added checkboxes for format
 ![](https://i.ibb.co/LXQPxJYR/image.png)
